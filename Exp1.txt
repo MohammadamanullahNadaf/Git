@@ -1,0 +1,13 @@
+Cmd>mkdir GitExperiment
+Cmd>cd GitExperiment
+Cmd>git init
+Cmd>Initialized empty Git repository
+Cmd>echo This is my first Git experiment>Sample.txt
+Cmd>dir
+Cmd>git status
+Cmd>git add sample.txt
+Cmd>git status
+Cmd>git commit -m "First commit"
+Cmd>git config --global user.name "Student Name"
+Cmd>git config --global user.email student@example.com
+git config --global

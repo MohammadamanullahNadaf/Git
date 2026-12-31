@@ -1,0 +1,10 @@
+mkdir exp8-view-commit
+cd exp8-view-commit
+git init
+git config user.name "Student Author"
+git config user.email "Student123@gmail.com"
+echo "Important project configuration data" > config.json
+git add config.json
+git commit -m "Add configuration file"
+git log --oneline
+git show -S 1a72c9d

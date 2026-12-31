@@ -1,0 +1,25 @@
+mkdir exp5
+cd exp5
+git init --bare central.git
+git clone central.git teammate
+cd teammate
+echo "Initial content" > file.txt
+git add .
+git commit -m "Initial commit"
+git push -u origin master
+cd ...
+git clone central.git myrepo
+cd myrepo
+echo "My local work" > local.txt
+git add .
+git commit -m "Local commit"
+cd ../teammate
+echo "Remote update" > update.txt
+git add .
+git commit -m "Remote upadate"
+git push origin master
+cd ../myrepo
+git fetch origin
+git rebase origin/master
+git log --oneline --graph
+git push orgin master
